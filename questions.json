@@ -1,0 +1,398 @@
+{
+  "heading": "SE6M4_Assessment_Math",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Find the measure of ∠x in the below figure.<br><img width='30%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "25°" },
+      { "text": "35°" },
+      { "text": "40°" },
+      { "text": "30°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the measure of ∠a?<br><img width='33%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" },
+      { "text": "60°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "What will be the angle, measured clockwise, from the hour hand to the minute hand at 4:40 PM?<br><img width='28%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "100°" },
+      { "text": "110°" },
+      { "text": "120°" },
+      { "text": "130°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Study the given figure and select the correct option.<br><img width='30%' src='./assests/images/4.png'> <ol type='I'><li>PQ||RS</li><li>UV||WX</li></ol>",
+    "options": [
+      { "text": "Both I and II are true" },
+      { "text": "Both I and II are false" },
+      { "text": "I is true but II is false" },
+      { "text": "I is false but II is true" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "In the given figure find the value of a.<br><img width='38%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "70.5°" },
+      { "text": "60.5°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Study the given figure and choose the correct option.<br><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "The given measure of angles is correct" },
+      { "text": "The given measure of angles is incorrect" },
+      { "text": "Insufficient information" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "If the two blue lines in the given figure are parallel. What is the minimum number of angles that we need to find the measure of all the angles?<br><img width='30%' src='./assests/images/7.png'>",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "If the line AB, CD and EF are parallel to each other, find the measure of x.<br><img width='30%' src='./assests/images/8.png'>",
+    "options": [
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "70.5°" },
+      { "text": "80°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "What is the value of angle a in the given regular polygon?<br><img width='30%' src='./assests/images/9.png'>",
+    "options": [
+      { "text": "30°" },
+      { "text": "40°" },
+      { "text": "50°" },
+      { "text": "60°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Find the value of x.<br><img width='30%' src='./assests/images/10.png'>",
+    "options": [
+      { "text": "30°" },
+      { "text": "32°" },
+      { "text": "35°" },
+      { "text": "37°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "If AB is a line, what is the measure of angle x and y?<br><img width='30%' src='./assests/images/11.png'>",
+    "options": [
+      { "text": "155°, 30°" },
+      { "text": "155°, 25°" },
+      { "text": "145°, 75°" },
+      { "text": "160°, 30°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "How many diagonals does a 7-sided polygon have?",
+    "options": [
+      { "text": "21" },
+      { "text": "14" },
+      { "text": "35" },
+      { "text": "42" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "A mirror is shaped like a regular pentagon. Sonia wants to add decorative edges along all the diagonals of the mirror. How many diagonals will she have to add?",
+    "options": [
+      { "text": "1" },
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "A spy has left a coded message on an octagonal table. To unlock it, you must calculate the sum of the interior angles of the table’s shape.",
+    "options": [
+      { "text": "1080°" },
+      { "text": "1180°" },
+      { "text": "1170°" },
+      { "text": "1000°" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "The king's castle has a regular hexagonal stained-glass window. Each interior angle is decorated with golden patterns. What is the measure of one interior angle of the window?",
+    "options": [
+      { "text": "180°" },
+      { "text": "160°" },
+      { "text": "140°" },
+      { "text": "120°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "If DE || CB, what is the value of b - a?<br><img width='34%' src='./assests/images/12.png'>",
+    "options": [
+      { "text": "10°" },
+      { "text": "15°" },
+      { "text": "30°" },
+      { "text": "35°" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Find the measure of x.<br><img width='30%' src='./assests/images/13.png'>",
+    "options": [
+      { "text": "20°" },
+      { "text": "15°" },
+      { "text": "10°" },
+      { "text": "5°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "If ‘butter’ is called ‘lemon’, ‘lemon’ is called ‘pudding’, and so on, which one is sour in taste?",
+    "options": [
+      { "text": "Pie" },
+      { "text": "Butter" },
+      { "text": "Lemon" },
+      { "text": "Pudding" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "In a certain code, if <b>MARCH = 43</b>, then what will <b>APRIL</b> equal to?",
+    "options": [
+      { "text": "52" },
+      { "text": "54" },
+      { "text": "56" },
+      { "text": "58" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "In a code language, <b>“135”</b> means <b>“RED BIG BALL”</b>, <b>“572”</b> means <b>“BLUE BALL ROLLS”</b>, and <b>“296”</b> means <b>“ROLLS ARE SMOOTH”</b>. Which code means <b>“BLUE”</b>?",
+    "options": [
+      { "text": "7" },
+      { "text": "5" },
+      { "text": "2" },
+      { "text": "1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "In a certain code, <b>HORSE is written as DRQNG</b>.<br> How is <b>SHEEP</b> written in that code?",
+    "options": [
+      { "text": "ODGGR" },
+      { "text": "ODDGR" },
+      { "text": "PEEHS" },
+      { "text": "NCCDQ" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "The exterior angle at a vertex of a triangle is 120°. One of the opposite interior angles is 50°. What is the other opposite interior angle?",
+    "options": [
+      { "text": "50°" },
+      { "text": "60°" },
+      { "text": "70°" },
+      { "text": "80°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "A triangle has a base 10 cm and height 15 cm. If another triangle has double the base and half the height, what happens to the area?",
+    "options": [
+      { "text": "Stays the same" },
+      { "text": "Doubles" },
+      { "text": "Halves" },
+      { "text": "Becomes one-fourth" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "A triangle has angles in the ratio 2:3:5. What is the measure of the smallest angle?",
+    "options": [
+      { "text": "18°" },
+      { "text": "20°" },
+      { "text": "36°" },
+      { "text": "40°" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "The perimeter of a square is 48 cm. What is its area?",
+    "options": [
+      { "text": "0.0144 m²" },
+      { "text": "0.064 m²" },
+      { "text": "0.0100 m²" },
+      { "text": "0.036 m²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 26,
+    "question": "A square and a rectangle have the same perimeter, but the rectangle’s length is twice its width. What is the width of the rectangle in terms of perimeter?",
+    "options": [
+      { "text": "P/2" },
+      { "text": "P/3" },
+      { "text": "P/6" },
+      { "text": "P/8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": "A farmer wants to fence a triangular field with sides measuring 20 m, 35 m, and 45 m. What is the total cost of fencing at 22.2 per meter?",
+    "options": [
+      { "text": "$2220" },
+      { "text": "$2220.2" },
+      { "text": "$2202" },
+      { "text": "$2022" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": "A rectangular wall has 2 identical square holes cut into it to allow for windows. What is the remaining area of the wall?<br><img width='45%' src='./assests/images/14.png'>",
+    "options": [
+      { "text": "0.12 dam²" },
+      { "text": "0.012 dam²" },
+      { "text": "0.0012 dam²" },
+      { "text": "1.2 dam²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "A square-shaped rug has a side length of 60 cm. What will be the perimeter if its side is increased by 40%?",
+    "options": [
+      { "text": "2800 mm" },
+      { "text": "3360 mm" },
+      { "text": "3200 mm" },
+      { "text": "3000 mm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "A school playground has a rectangular grassy area of length 80 ft and width 50 ft and a paved path of 6 ft width running around the outside. What is the area of the paved path?",
+    "options": [
+      { "text": "3024 ft²" },
+      { "text": "3420 ft²" },
+      { "text": "3900 ft²" },
+      { "text": "3850 ft²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 31,
+    "question": "A rectangular swimming pool is 40 feet long and 25 feet wide. If 1 square foot = 0.0929 square meters, what is the pool’s area in square meters?",
+    "options": [
+      { "text": "91.4 m²" },
+      { "text": "92.9 m²" },
+      { "text": "93.7 m²" },
+      { "text": "90.4 m²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "A rectangular sheet of metal measuring 40 cm × 30 cm is cut into small squares of sides 4 cm. How many squares can be cut from it?",
+    "options": [
+      { "text": "90" },
+      { "text": "85" },
+      { "text": "80" },
+      { "text": "75" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 33,
+    "question": "Find the area of the unshaded region.<br><img width='33%' src='./assests/images/15.png'>",
+    "options": [
+      { "text": "190.5 m²" },
+      { "text": "200 m²" },
+      { "text": "186.5 m²" },
+      { "text": "219.5 m²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "question": "Find the area of the given figure.<br><img width='30%' src='./assests/images/16.png'>",
+    "options": [
+      { "text": "92 sq ft" },
+      { "text": "93 sq ft" },
+      { "text": "94 sq ft" },
+      { "text": "95 sq ft" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": "What is the smallest possible perimeter that Alex can achieve by arranging 8 square tiles, each of 2 ft side, edge-to-edge?",
+    "options": [
+      { "text": "196 in" },
+      { "text": "210 in" },
+      { "text": "288 in" },
+      { "text": "290 in" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
